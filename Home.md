@@ -18,7 +18,7 @@
 - Controladores
 - Capa de Acceso a Datos (BBDD)
 
-## [6. Configuració i Requisits](#6.-Configuració-i-requisits)
+## [6. Configuració i Requisits](#/6.-Configuració-i-requisits)
 wiki/6.-Configuració-i-requisits.
 - Requisitos del Sistema
 - Configuración del Entorno
