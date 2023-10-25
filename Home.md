@@ -1,13 +1,8 @@
-# Documentación Técnica
+# Documentación Técnica - Index
 
-## <a href="https://github.com/JayMarc13/ACMEET12/wiki/1.-Introducci%C3%B3">Introducción</a>
-- Propósito
-- Alcance
-- Público Objetivo
+## <a href="https://github.com/JayMarc13/ACMEET12/wiki/1.-Introducci%C3%B3" target="_blank">Introducción</a>
 
-## Arquitectura
-- Arquitectura General
-- Tecnologías Utilizadas
+## <a href="https://github.com/JayMarc13/ACMEET12/wiki/2.-Arquitectura" target="_blank">Arquitectura</a>
 
 ## Frontend (Angular)
 - Componentes
