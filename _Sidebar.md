@@ -1,10 +1,10 @@
-Index
-Introducció
-Arquitectura
-Frontend
-Backend
-Base de dades
-Configuració i requisits
-Us i exemples
-Proves
-Desplegament
+1. Index
+1. Introducció
+1. Arquitectura
+1. Frontend
+1. Backend
+1. Base de dades
+1. Configuració i requisits
+1. Us i exemples
+1. Proves
+1. Desplegament
