@@ -6,5 +6,5 @@
 1. Base de dades
 1. Configuració i requisits
 1. Us i exemples
-1. Proves
 1. Desplegament
+1. Proves
